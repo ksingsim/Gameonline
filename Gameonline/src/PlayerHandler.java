@@ -80,7 +80,7 @@ public class PlayerHandler {
                         String cmd = (String)obj;
                         handleCommand(players.get(playerId), cmd);
 
-                        Server.broadcastPlayer();ิ
+                        Server.broadcastPlayer();
                     }
                 }
             }
@@ -156,4 +156,5 @@ public class PlayerHandler {
         }
 
     }
+
 }
